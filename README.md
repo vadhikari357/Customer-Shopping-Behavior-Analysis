@@ -72,6 +72,8 @@ It aims to present:
 - Subscription-related insights.
 - Key business metrics and trends.
 
+<img width="918" height="505" alt="image" src="https://github.com/user-attachments/assets/a6b023e4-c21f-4e61-a19a-c3ae2f9aded8" />
+
 ## Results
 
 The project provides an end-to-end workflow for analyzing customer shopping data using multiple data analytics tools.
@@ -101,21 +103,6 @@ Based on the findings from the analysis, businesses can explore opportunities to
 - Business Analysis
 - Data-Driven Decision Making
 
-Customer Shopping Behavior Analysis/
-│
-├── Dataset/
-│   └── customer_shopping_behavior.csv
-│
-├── Python/
-│   └── Customer Shopping Behavior.ipynb
-│
-├── SQL/
-│   └── customer shopping behavior.sql
-│
-├── PowerBI/
-│   └── customer behavior dashboard.pbix
-│
-└── README.md
 ---
 
 **Project Name:** Customer Shopping Behavior Analysis
